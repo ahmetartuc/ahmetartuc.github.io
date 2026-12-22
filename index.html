@@ -111,11 +111,6 @@ h2{margin:0;font-weight:800;line-height:1;font-size:clamp(2.2rem,8vw,3.6rem);fon
 .cves a:hover::before,.cves a:focus-visible::before{transform:scaleX(1)}
 .cid{font-weight:800;line-height:1;font-size:clamp(2.1rem,10vw,4.4rem);font-variation-settings:"wdth" 62;font-variant-numeric:tabular-nums;transition:color .3s}
 .cid span{color:var(--muted);font-weight:500;transition:color .3s}
-.cve-main{display:block;min-width:0}
-.cve-info{display:block;margin-top:.55rem;color:var(--muted);font-size:1rem;line-height:1.4;transition:color .3s}
-.cve-info strong{color:var(--ink);font-weight:700;margin-right:.35rem;transition:color .3s}
-.sev{display:inline-block;margin-left:.5rem;color:var(--amber);font-weight:700;white-space:nowrap;transition:color .3s}
-.cves a:hover :is(.cve-info,.cve-info strong,.sev),.cves a:focus-visible :is(.cve-info,.cve-info strong,.sev){color:var(--amber-ink)}
 .go{display:flex;align-items:center;gap:.5rem;font-size:.95rem;font-weight:600;color:var(--amber);white-space:nowrap;transition:color .3s}
 .go svg{width:1.3rem;height:1.3rem;transition:transform .35s var(--ease)}
 .cves a:hover .cid,.cves a:hover .cid span,.cves a:hover .go,
@@ -215,10 +210,10 @@ footer a{color:var(--muted)}
       <h2>Vulnerability research</h2>
     </div>
     <ul class="cves reveal">
-      <li><a href="/research/cve-2025-12543"><span class="cve-main"><span class="cid"><span>CVE-</span>2025-12543</span><span class="cve-info"><strong>Undertow / WildFly</strong> Host header validation bypass <b class="sev">9.6 Critical</b></span></span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
-      <li><a href="/research/cve-2026-24737"><span class="cve-main"><span class="cid"><span>CVE-</span>2026-24737</span><span class="cve-info"><strong>jsPDF</strong> PDF object injection <b class="sev">8.1 High</b></span></span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
-      <li><a href="/research/cve-2025-69219"><span class="cve-main"><span class="cid"><span>CVE-</span>2025-69219</span><span class="cve-info"><strong>Apache Airflow HTTP provider</strong> Unsafe pickle deserialization</span></span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
-      <li><a href="/research/cve-2025-61035"><span class="cve-main"><span class="cid"><span>CVE-</span>2025-61035</span><span class="cve-info"><strong>seffaflik (PyPI)</strong> Symlink file overwrite and exposed API key</span></span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
+      <li><a href="/research/cve-2025-12543"><span class="cid"><span>CVE-</span>2025-12543</span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
+      <li><a href="/research/cve-2026-24737"><span class="cid"><span>CVE-</span>2026-24737</span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
+      <li><a href="/research/cve-2025-69219"><span class="cid"><span>CVE-</span>2025-69219</span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
+      <li><a href="/research/cve-2025-61035"><span class="cid"><span>CVE-</span>2025-61035</span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
     </ul>
   </section>
 
