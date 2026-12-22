@@ -8,7 +8,7 @@
     '.lightbox{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:1rem;border:0;box-sizing:border-box;background:transparent;cursor:zoom-out}'+
     '.lightbox[open]{display:flex;align-items:center;justify-content:center}'+
     '.lightbox::backdrop{background:rgba(0,0,0,.88)}'+
-    '.lightbox img{width:auto;height:auto;max-width:100%;max-height:100%;margin:0;border:0;border-radius:8px;cursor:default}'+
+    '.lightbox img{width:auto;height:auto;max-width:min(100%,88vw);max-height:80vh;margin:0;border:0;border-radius:8px;cursor:default}'+
     '.lightbox button{position:absolute;top:1rem;right:1rem;width:2.75rem;height:2.75rem;border:1px solid #2a2a2e;border-radius:999px;background:#141416;color:#f4f2f0;font:700 1.4rem/1 sans-serif;cursor:pointer}'+
     'html.lightbox-open{overflow:hidden}';
   document.head.appendChild(css);
