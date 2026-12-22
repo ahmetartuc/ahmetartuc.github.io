@@ -86,6 +86,7 @@ h1 .line:not(:last-child){margin-bottom:-.08em}
 h1 .line span{display:block;transform:translateY(118%);animation:rise .9s var(--ease) forwards}
 h1 .line:nth-child(2) span{animation-delay:.12s}
 @keyframes rise{to{transform:none}}
+.tagline{margin:1.75rem 0 0;max-width:34rem;font-size:clamp(1.1rem,2.6vw,1.4rem);line-height:1.45;color:var(--muted)}
 .hero-row{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem 2rem;margin-top:2.25rem}
 .certs{display:flex;gap:.7rem;list-style:none;margin:0;padding:0}
 .certs a{display:block;width:4.25rem;transition:transform .25s var(--ease)}
@@ -111,6 +112,11 @@ h2{margin:0;font-weight:800;line-height:1;font-size:clamp(2.2rem,8vw,3.6rem);fon
 .cves a:hover::before,.cves a:focus-visible::before{transform:scaleX(1)}
 .cid{font-weight:800;line-height:1;font-size:clamp(2.1rem,10vw,4.4rem);font-variation-settings:"wdth" 62;font-variant-numeric:tabular-nums;transition:color .3s}
 .cid span{color:var(--muted);font-weight:500;transition:color .3s}
+.cve-main{display:block;min-width:0}
+.cve-info{display:block;margin-top:.55rem;color:var(--muted);font-size:1rem;line-height:1.4;transition:color .3s}
+.cve-info strong{color:var(--ink);font-weight:700;margin-right:.35rem;transition:color .3s}
+.sev{display:inline-block;margin-left:.5rem;color:var(--amber);font-weight:700;white-space:nowrap;transition:color .3s}
+.cves a:hover :is(.cve-info,.cve-info strong,.sev),.cves a:focus-visible :is(.cve-info,.cve-info strong,.sev){color:var(--amber-ink)}
 .go{display:flex;align-items:center;gap:.5rem;font-size:.95rem;font-weight:600;color:var(--amber);white-space:nowrap;transition:color .3s}
 .go svg{width:1.3rem;height:1.3rem;transition:transform .35s var(--ease)}
 .cves a:hover .cid,.cves a:hover .cid span,.cves a:hover .go,
@@ -186,6 +192,7 @@ footer a{color:var(--muted)}
     <div class="hero-grid" aria-hidden="true"></div>
     <div class="spot" aria-hidden="true"></div>
     <h1><span class="line"><span>Ahmet</span></span><span class="line"><span>Artuç</span></span></h1>
+    <p class="tagline">Senior Consultant in offensive security. I find and report vulnerabilities in widely used software.</p>
     <div class="hero-row">
       <ul class="certs" aria-label="Certifications">
         <li><a target="_blank" rel="noopener noreferrer" href="https://www.credential.net/648e2de7-553c-44e0-9660-3fd3d7b7b051" title="OffSec Certified Professional (OSCP)"><img src="https://www.offsec.com/_astro/PEN-200.BOquaroK.svg" alt="OSCP badge" width="68" height="68"></a></li>
@@ -210,10 +217,10 @@ footer a{color:var(--muted)}
       <h2>Vulnerability research</h2>
     </div>
     <ul class="cves reveal">
-      <li><a href="/research/cve-2026-24737"><span class="cid"><span>CVE-</span>2026-24737</span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
-      <li><a href="/research/cve-2025-69219"><span class="cid"><span>CVE-</span>2025-69219</span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
-      <li><a href="/research/cve-2025-61035"><span class="cid"><span>CVE-</span>2025-61035</span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
-      <li><a href="/research/cve-2025-12543"><span class="cid"><span>CVE-</span>2025-12543</span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
+      <li><a href="/research/cve-2025-12543"><span class="cve-main"><span class="cid"><span>CVE-</span>2025-12543</span><span class="cve-info"><strong>Undertow / WildFly</strong> Host header validation bypass <b class="sev">9.6 Critical</b></span></span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
+      <li><a href="/research/cve-2026-24737"><span class="cve-main"><span class="cid"><span>CVE-</span>2026-24737</span><span class="cve-info"><strong>jsPDF</strong> PDF object injection <b class="sev">8.1 High</b></span></span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
+      <li><a href="/research/cve-2025-69219"><span class="cve-main"><span class="cid"><span>CVE-</span>2025-69219</span><span class="cve-info"><strong>Apache Airflow HTTP provider</strong> Unsafe pickle deserialization</span></span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
+      <li><a href="/research/cve-2025-61035"><span class="cve-main"><span class="cid"><span>CVE-</span>2025-61035</span><span class="cve-info"><strong>seffaflik (PyPI)</strong> Symlink attack and insecure file permissions</span></span><span class="go"><span class="txt">Read</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></li>
     </ul>
   </section>
 
@@ -223,7 +230,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="reveal">
       <ul class="chips featured">
-        <li><a target="_blank" rel="noopener noreferrer" href="https://support.apple.com/en-us/102774">Apple <span class="when">Aug 2026</span></a></li>
+        <li><a target="_blank" rel="noopener noreferrer" href="https://support.apple.com/en-us/102774">Apple web servers <span class="when">Aug 2026</span></a></li>
         <li><a target="_blank" rel="noopener noreferrer" href="https://msrc.microsoft.com/update-guide/acknowledgement/online">Microsoft MSRC <span class="when">Feb 2026</span></a></li>
       </ul>
       <ul class="chips">
